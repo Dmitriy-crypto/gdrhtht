@@ -1,0 +1,70 @@
+{
+  "20567f98-a884-44f8-b5f5-7d245548ff3a": {
+    "user_id": 1339512621,
+    "product_id": "7ba8f894-37db-4522-9442-caa459a2ed3c",
+    "status": "pending",
+    "topic_id": null
+  },
+  "f1412885-d304-49dd-836b-c73fe2b0a9db": {
+    "user_id": 1339512621,
+    "product_id": "7ba8f894-37db-4522-9442-caa459a2ed3c",
+    "status": "pending",
+    "topic_id": null
+  },
+  "61b61b48-a45e-428b-ba1c-0be61c7823dc": {
+    "user_id": 1339512621,
+    "product_id": "7ba8f894-37db-4522-9442-caa459a2ed3c",
+    "status": "pending",
+    "topic_id": null
+  },
+  "58b35b64-0e7e-40bf-bab0-1296459d6a3c": {
+    "user_id": 1339512621,
+    "product_id": "7ba8f894-37db-4522-9442-caa459a2ed3c",
+    "status": "completed",
+    "topic_id": 14,
+    "key": "Huy"
+  },
+  "4a16baf0-ab88-4e01-b145-a2bfb0706516": {
+    "user_id": 1016844725,
+    "product_id": "b18f2b9d-bc95-48c5-9dea-7aadb68919bf",
+    "status": "completed",
+    "topic_id": 19,
+    "key": "Мм, хуета"
+  },
+  "8520f9ff-af3a-4999-a412-a047d94d4904": {
+    "user_id": 1339512621,
+    "product_id": "7ba8f894-37db-4522-9442-caa459a2ed3c",
+    "status": "pending",
+    "topic_id": null
+  },
+  "6ae76f18-2940-4e67-869b-9a52cdc34068": {
+    "user_id": 1339512621,
+    "product_id": "7ba8f894-37db-4522-9442-caa459a2ed3c",
+    "status": "pending",
+    "topic_id": null
+  },
+  "5acff811-0580-4f80-bba8-9a64d0b98962": {
+    "user_id": 1339512621,
+    "product_id": "7ba8f894-37db-4522-9442-caa459a2ed3c",
+    "status": "rejected",
+    "topic_id": 51
+  },
+  "1da976d1-5e39-4cc0-bdbc-d2b7011f4a41": {
+    "user_id": 1016844725,
+    "product_id": "e497dba9-9d22-44bd-a91e-a6131806118b",
+    "status": "pending",
+    "topic_id": null
+  },
+  "19478887-981b-4204-8a7c-9fda7e18339e": {
+    "user_id": 1016844725,
+    "product_id": "e497dba9-9d22-44bd-a91e-a6131806118b",
+    "status": "rejected",
+    "topic_id": 55
+  },
+  "c9caee06-da34-4ea1-9172-1bc5695c332c": {
+    "user_id": 1339512621,
+    "product_id": "7ba8f894-37db-4522-9442-caa459a2ed3c",
+    "status": "pending",
+    "topic_id": null
+  }
+}

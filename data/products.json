@@ -1,0 +1,27 @@
+{
+  "7ba8f894-37db-4522-9442-caa459a2ed3c": {
+    "category_id": "c082e58f-6c09-4a0d-a030-5872a07d5b8d",
+    "name": "huy",
+    "price": 500.0,
+    "keys_file": "7ba8f894-37db-4522-9442-caa459a2ed3c.txt"
+  },
+  "f94870d0-2d9a-446f-97d4-a0d410c15ccc": {
+    "category_id": "d786daa2-150c-4764-ba0d-83a1dfb17124",
+    "name": "Сопровождение 7 карта",
+    "price": 500.0,
+    "keys_file": "f94870d0-2d9a-446f-97d4-a0d410c15ccc.txt"
+  },
+  "b18f2b9d-bc95-48c5-9dea-7aadb68919bf": {
+    "category_id": "a0220ece-deef-4d48-ae18-d4c0fc28a28b",
+    "name": "Шлем 6ур",
+    "price": 10.0,
+    "keys_file": "b18f2b9d-bc95-48c5-9dea-7aadb68919bf.txt"
+  },
+  "e497dba9-9d22-44bd-a91e-a6131806118b": {
+    "category_id": "e0505192-fcf7-4360-b333-201e77d067db",
+    "name": "60uc",
+    "price": 87.0,
+    "keys_file": "e497dba9-9d22-44bd-a91e-a6131806118b.txt",
+    "photo_file_id": null
+  }
+}

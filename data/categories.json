@@ -1,0 +1,30 @@
+{
+  "c082e58f-6c09-4a0d-a030-5872a07d5b8d": {
+    "name": "ff",
+    "products": [
+      "7ba8f894-37db-4522-9442-caa459a2ed3c"
+    ]
+  },
+  "d786daa2-150c-4764-ba0d-83a1dfb17124": {
+    "name": "Сопровождения",
+    "products": [
+      "f94870d0-2d9a-446f-97d4-a0d410c15ccc"
+    ]
+  },
+  "a0220ece-deef-4d48-ae18-d4c0fc28a28b": {
+    "name": "Вещи",
+    "products": [
+      "b18f2b9d-bc95-48c5-9dea-7aadb68919bf"
+    ]
+  },
+  "e0505192-fcf7-4360-b333-201e77d067db": {
+    "name": "60uc",
+    "products": [
+      "e497dba9-9d22-44bd-a91e-a6131806118b"
+    ]
+  },
+  "a7d0ba0b-3dcb-4b68-a34e-284125b4811d": {
+    "name": "60uc пополнение по айди",
+    "products": []
+  }
+}
